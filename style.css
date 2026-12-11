@@ -1,0 +1,121 @@
+.happy-monkey-regular {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+   text-align: center;
+}
+
+body{
+   font-family: "Happy Monkey", system-ui;
+   background-color:#a2d2ff;
+   color:#ffffff;
+   font-size:25px;
+}
+
+h1,h2,h4,h3,p{   /* group css selector*/
+  text-shadow:0px 0px 2px black; 
+ 
+}
+
+#bday-age{
+  background-color:#EFB0C9;
+  padding:5px 10px;
+  border-radius:5px;
+  margin:15px 0px 25px 0px;
+}
+
+#bday-date{
+  background-color:#EFB0C9;
+  padding:5px 10px;
+  border-radius:5px;
+  margin:0px;
+
+}
+
+#luluboy{
+
+border:5px solid #EFB0C9;
+border-radius:50%;
+width:400px;
+height:400px;
+object-fit: cover;
+
+
+}
+
+#header{
+  display:flex;
+  flex-direction:column; /*main axis vertical rn*/
+  align-items:center;  /*cross axis horizontal rn*/
+   /*  align items on cross axis and justify content on main axis
+       when flex direction is coloumn the main axis is vertical 
+       when flex direction is row the main axis is horizontal
+   */  
+
+}
+
+.gift-section{
+  display:flex;
+  flex-direction:column; 
+  align-items:center;
+  margin-top:70px;
+}
+
+.gift-title{
+  margin-bottom:10px;
+}
+
+.gift-hint{
+  margin-top:0; 
+  margin-bottom:0;
+}
+
+.gift-wrap{
+background-image:url("gift wrap.avif");
+width:450px;
+border:6px solid #ffffff ;
+border-radius:5px;
+height:450px;
+margin-top:20px;
+}
+
+
+
+
+
+
+
+
+#first:hover{
+  background-image:url("HAPPY.gif");
+  background-size:cover;
+    
+}
+
+
+#second:hover{
+  background-image:url("hot.gif");
+  background-size: cover;
+}
+
+#third:hover{
+  background-image:url("aura.webp") ;
+  background-size:cover;
+}
+
+#fourth:hover{
+  background-image: url("badass.gif");
+  background-size:cover;
+  background-position: center;
+}
+
+#fifth{
+  height:300px;
+  
+}
+
+#fifth:hover{
+  background-image:url("cheers.gif");
+  background-size: cover;
+  background-position: center;
+}
